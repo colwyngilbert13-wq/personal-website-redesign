@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the layout scale correctly on phones and tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal website of Colwyn Gilbert, a student at TAMCC.">
+  <title>Colwyn Gilbert | Personal Website</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Site header: branding and main navigation -->
+  <header class="site-header">
+    <p class="brand">Colwyn Gilbert</p>
+    <!-- Main navigation for the personal website -->
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero section: introduction with local profile image -->
+    <section id="home" class="hero">
+      <img src="images/profile.svg" alt="Profile picture of Colwyn Gilbert" class="avatar">
+      <div>
+        <h1>Hi, I'm Colwyn Gilbert</h1>
+        <p>Welcome to my website</p>
+      </div>
+    </section>
+
+    <!-- About section: short bio and interests -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Colwyn Gilbert, a student at TAMCC who loves music, gaming, and hanging out with friends.
+      </p>
+
+      <article class="interests">
+        <h3>Things I Like</h3>
+        <ul>
+          <li>Music</li>
+          <li>Sports</li>
+          <li>Video games</li>
+          <li>Hanging out with friends</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Portfolio section: skills table and picture gallery -->
+    <section id="portfolio">
+      <h2>Portfolio</h2>
+
+      <h3>My Skills</h3>
+      <!-- Wrapper lets the table scroll sideways on very small screens -->
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">My skills and levels</caption>
+          <thead>
+            <tr>
+              <th scope="col">Skill</th>
+              <th scope="col">Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>HTML</td><td>Beginner</td></tr>
+            <tr><td>CSS</td><td>Beginner</td></tr>
+            <tr><td>Teamwork</td><td>Good</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>My Pictures</h3>
+      <div class="photos">
+        <!-- Local images stored in the images/ folder -->
+        <figure>
+          <img src="images/music.svg" alt="Graphic of a music note" loading="lazy">
+          <figcaption>Music</figcaption>
+        </figure>
+        <figure>
+          <img src="images/gaming.svg" alt="Graphic of a game controller" loading="lazy">
+          <figcaption>Gaming</figcaption>
+        </figure>
+        <!-- Online image hosted externally (credit is in the README) -->
+        <figure>
+          <img src="https://picsum.photos/id/1/600/400" alt="Laptop and coffee on a desk" loading="lazy">
+          <figcaption>Study setup (photo via Lorem Picsum)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Email: <a href="mailto:colwyngilbert@example.com">colwyngilbert@example.com</a></p>
+    </section>
+
+  </main>
+
+  <!-- Site footer -->
+  <footer>
+    <p>Thanks for visiting! &copy; 2026 Colwyn Gilbert</p>
+  </footer>
+
+</body>
+</html>

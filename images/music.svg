@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Music note graphic">
+  <rect width="600" height="400" fill="#333333"/>
+  <path d="M340 90v170a45 35 0 1 1-30-33V130l-110 25v140a45 35 0 1 1-30-33V120z" fill="#5eead4"/>
+</svg>
