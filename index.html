@@ -15,6 +15,11 @@
   <!-- Site header: branding and main navigation -->
   <header class="site-header">
     <p class="brand">Colwyn Gilbert</p>
+    <!-- JS feature 3: live digital clock and date; JS feature 2: theme toggle -->
+    <div class="header-tools">
+      <p id="clock" class="clock" aria-live="off"></p>
+      <button type="button" id="theme-toggle" class="btn btn-small" aria-pressed="false">Dark mode</button>
+    </div>
     <!-- Main navigation for the personal website -->
     <nav aria-label="Main navigation">
       <ul>
@@ -33,7 +38,8 @@
       <img src="images/profile.svg" alt="Profile picture of Colwyn Gilbert" class="avatar">
       <div>
         <h1>Hi, I'm Colwyn Gilbert</h1>
-        <p>Welcome to my website</p>
+        <!-- JS feature 1: greeting changes with the visitor's local time -->
+        <p id="welcome-message">Welcome to my website</p>
       </div>
     </section>
 
@@ -62,7 +68,7 @@
       <h3>My Skills</h3>
       <!-- Wrapper lets the table scroll sideways on very small screens -->
       <div class="table-wrap">
-        <table>
+        <table id="skills-table">
           <caption class="visually-hidden">My skills and levels</caption>
           <thead>
             <tr>
@@ -70,13 +76,31 @@
               <th scope="col">Level</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody id="skills-body">
             <tr><td>HTML</td><td>Beginner</td></tr>
             <tr><td>CSS</td><td>Beginner</td></tr>
             <tr><td>Teamwork</td><td>Good</td></tr>
           </tbody>
         </table>
       </div>
+
+      <!-- JS feature 4: read form values and add a new row to the skills table -->
+      <form id="skill-form" class="skill-form">
+        <h4>Add a skill</h4>
+        <label for="skill-name">Skill</label>
+        <input type="text" id="skill-name" maxlength="30" required>
+
+        <label for="skill-level">Level</label>
+        <select id="skill-level">
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Good</option>
+          <option>Advanced</option>
+        </select>
+
+        <button type="submit" class="btn">Add skill</button>
+        <p id="skill-message" class="form-message" role="status"></p>
+      </form>
 
       <h3>My Pictures</h3>
       <div class="photos">
@@ -109,6 +133,12 @@
   <footer>
     <p>Thanks for visiting! &copy; 2026 Colwyn Gilbert</p>
   </footer>
+
+  <!-- JS feature 5: back-to-top button, shown after scrolling down -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>&uarr;</button>
+
+  <!-- External JavaScript file -->
+  <script src="js/script.js" defer></script>
 
 </body>
 </html>
