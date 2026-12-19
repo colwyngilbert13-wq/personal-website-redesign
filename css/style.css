@@ -154,3 +154,95 @@ footer {
   .photos { grid-template-columns: repeat(3, 1fr); }
   h1 { font-size: 2.8rem; }
 }
+
+/* ==========================================================
+   JavaScript feature styles
+   ========================================================== */
+
+/* ---------- Header tools: clock and theme button ---------- */
+.header-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 10px;
+}
+
+.clock { margin: 0; font-size: 0.9rem; color: var(--accent-light); }
+
+/* ---------- Buttons ---------- */
+.btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn:hover, .btn:focus { background: #115e59; }
+.btn-small { padding: 6px 12px; font-size: 0.85rem; }
+
+/* ---------- Add-skill form ---------- */
+.skill-form {
+  display: grid;
+  gap: 8px;
+  background: white;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  margin-top: 1rem;
+}
+
+.skill-form h4 { margin: 0; }
+
+.skill-form input,
+.skill-form select {
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+}
+
+.form-message { margin: 0; min-height: 1.5em; color: var(--accent); }
+
+/* ---------- Back-to-top button ---------- */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--accent);
+  color: white;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.back-to-top[hidden] { display: none; }
+
+/* ---------- Dark mode (added by JavaScript) ---------- */
+body.dark-mode {
+  --bg: #121b1d;
+  --text: #e8eef0;
+  --accent: #2dd4bf;
+}
+
+body.dark-mode .interests,
+body.dark-mode .skill-form,
+body.dark-mode table { background-color: #1c2a2d; color: var(--text); }
+
+body.dark-mode th { color: #0b1415; }
+body.dark-mode td, body.dark-mode th { border-color: #3a4a4d; }
+body.dark-mode .btn,
+body.dark-mode .back-to-top { color: #0b1415; }
+body.dark-mode .skill-form input,
+body.dark-mode .skill-form select { background: #121b1d; color: var(--text); border-color: #3a4a4d; }
+
+/* ---------- Desktop: keep clock and button on the right ---------- */
+@media (min-width: 900px) {
+  .header-tools { flex-wrap: nowrap; }
+}
